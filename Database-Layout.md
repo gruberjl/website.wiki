@@ -1,4 +1,4 @@
-### DB Layout
+
 * Collection1: Course
   * Document: Example: MS-500
     * Collection: Users: Composing of roles, teachers and students
